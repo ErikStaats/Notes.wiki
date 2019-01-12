@@ -6,4 +6,6 @@ Welcome to the personal notes of Erik Staats.
 
 * [Home](Home)
     * [GitHub Notes](GitHub/GitHub)
+    * Ubuntu Notes
+        * [Package Management Notes](Ubuntu/PackageManagement)
 
