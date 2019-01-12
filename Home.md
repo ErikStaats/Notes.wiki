@@ -8,4 +8,5 @@ Welcome to the personal notes of Erik Staats.
     * [GitHub Notes](GitHub)
     * [Ubuntu Notes](Ubuntu)
         * [Package Management Notes](PackageManagement)
+    * [Work Journal](WorkJournal)
 
