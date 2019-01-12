@@ -1,8 +1,6 @@
 # GitHub Notes
 
-[TOC]
-
-## Links {#links}
+## Links
 
 * [Mastering Markdown](https://guides.github.com/features/mastering-markdown)
 
