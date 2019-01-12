@@ -2,5 +2,5 @@
 
 ## Week of 01/07/2019
 
-* [Added GitHub Notes.](/GitHub/GitHub.md)
+* [Added GitHub Notes.](../GitHub/GitHub.md)
 
