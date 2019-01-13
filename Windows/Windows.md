@@ -10,3 +10,5 @@ The following shows the Windows setup sequence for a Lenovo ThinkPad Carbon X1.
 
 [[SelectLanguage.gif|Select Language]]
 
+[[CortanaIntro1.gif|Cortana Intro 1]]
+
