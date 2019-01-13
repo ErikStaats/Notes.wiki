@@ -3,5 +3,6 @@
 ## Week of 01/07/2019
 
 * Added [GitHub Notes](GitHub),
-[Package Management Notes](PackageManagement), and [Ubuntu Notes](Ubuntu).
+[Package Management Notes](PackageManagement), [Ubuntu Notes](Ubuntu), and
+[Windows Notes](Windows).
 
