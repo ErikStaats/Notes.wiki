@@ -20,3 +20,13 @@ The following shows the Windows setup sequence for a Lenovo ThinkPad Carbon X1.
 
 [[CortanaIntro5.gif|Cortana Intro 5]]
 
+[[ConfigRegion.gif]|Config Region]]
+
+[[ConfigKeyboard.gif|Config Keyboard]]
+
+[[ConfigKeyboard2.gif|Config Second Keyboard]]
+
+[[ConfigNetwork.gif|Config Network]]
+
+[[LookForUpdates.gif|Look for Updates]]
+
