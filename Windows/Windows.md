@@ -30,3 +30,21 @@ The following shows the Windows setup sequence for a Lenovo ThinkPad Carbon X1.
 
 [[LookForUpdates.gif|Look for Updates]]
 
+[[License.gif|License]]
+
+[[SomethingWentWrong.gif|Something Went Wrong]]
+
+[[SetUserName.gif|Set User Name]]
+
+[[SetPassword.gif|Set Password]]
+
+[[ConfirmPassword.gif|Confirm Password]]
+
+[[ConfigFingerprint.gif|Config Fingerprint]]
+
+[[ConfigCortana.gif|Config Cortana]]
+
+[[ConfigPrivacy.gif|Config Privacy]]
+
+[[RegisterDevice.gif|Register Device]]
+
