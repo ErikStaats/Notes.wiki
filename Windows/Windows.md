@@ -28,6 +28,8 @@ A few Cortana screens will be presented.
 
 [[CortanaIntro5.gif|Cortana Intro 5]]
 
+Select your region and click "Yes".
+
 [[ConfigRegion.gif|Config Region]]
 
 Select your keyboard layout and click "Yes".
