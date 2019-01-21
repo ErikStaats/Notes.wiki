@@ -44,7 +44,7 @@ Configure your network and click "Connect" to connect to it.
 
 [[ConfigNetwork.gif|Config Network]]
 
-The installer will then look for updates.
+The set up will then look for updates.
 
 [[LookForUpdates.gif|Look for Updates]]
 
@@ -52,7 +52,7 @@ A license screen will be presented. Click "Accept".
 
 [[License.gif|License]]
 
-If the network connection fails, click "Skip" to install off-line.
+If the network connection fails, click "Skip" to set up off-line.
 
 [[SomethingWentWrong.gif|Something Went Wrong]]
 
@@ -83,4 +83,25 @@ When presented with the privacy configuration, click "Accept".
 When presented with the registration screen, click "Skip".
 
 [[RegisterDevice.gif|Register Device]]
+
+The configuration is now complete. Several set up progress screens will be
+presented.
+
+[[SettingUp1.gif|Setting Up 1]]
+
+[[SettingUp2.gif|Setting Up 2]]
+
+[[SettingUp3.gif|Setting Up 3]]
+
+[[SettingUp4.gif|Setting Up 4]]
+
+[[SettingUp5.gif|Setting Up 5]]
+
+[[SettingUp6.gif|Setting Up 6]]
+
+[[SettingUp7.gif|Setting Up 7]]
+
+Windows is now ready to use.
+
+[[WindowsReady.gif|Windows Ready]]
 
