@@ -33,11 +33,11 @@ The app will start creating the recovery image.
 
 [[CreatingRecoveryImage.gif|Creating Recovery Image]]
 
-Select the drive to use as the recovery drive.
+Select the drive to use as the recovery drive and click "Next".
 
 [[SelectRecoveryDrive.gif|Select Recovery Drive]]
 
-Confirm the recovery drive.
+Confirm the recovery drive and click "Create".
 
 [[ConfirmRecoveryDrive.gif|Confirm Recovery Drive]]
 
@@ -45,7 +45,7 @@ The app will start writing to the recovery drive.
 
 [[CreatingRecoveryDrive.gif|Creating Recovery Drive]]
 
-The recovery drive is now ready.
+The recovery drive is now ready. Click "Finish".
 
 [[RecoveryCreationComplete.gif|Recovery Creation Complete]]
 
