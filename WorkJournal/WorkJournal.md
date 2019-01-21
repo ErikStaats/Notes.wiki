@@ -2,6 +2,7 @@
 
 ## Week of 01/07/2019
 
+* Added [Windows Recovery Notes](WindowsRecovery).
 * Updated [Windows Notes](Windows).
 
 

@@ -1,5 +1,9 @@
 # Windows Notes
 
+## Links
+
+* [Windows Recovery Notes](WindowsRecovery)
+
 ## Windows Setup
 
 The following shows the Windows setup sequence for a Lenovo ThinkPad Carbon X1.
