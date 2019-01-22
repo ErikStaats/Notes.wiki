@@ -1,5 +1,9 @@
 # Windows Recovery Notes
 
+* [How to create a recovery disk](#how-to-create-a-recovery-disk)
+* [How to recover a system](#how-to-recover-a-system)
+
+
 ## How to create a recovery disk
 
 To create a Windows recovery disk, start by opening the control panel. Press the
