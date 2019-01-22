@@ -49,3 +49,67 @@ The recovery drive is now ready. Click "Finish".
 
 [[RecoveryCreationComplete.gif|Recovery Creation Complete]]
 
+
+## How to recover a system
+
+To recover the system, reboot and enter the boot menu by pressing F12.
+
+[[SelectBootMenu.gif|Select Boot Menu]]
+
+[[EnteringBootMenu1.gif|Entering Boot Menu 1]]
+
+[[EnteringBootMenu2.gif|Entering Boot Menu 2]]
+
+Select the recovery boot device. In this example, it's the USB drive.
+
+[[SelectBootDevice.gif|Select Boot Device]]
+
+Select the language.
+
+[[SelectLanguage.gif|Select Language]]
+
+Select the keyboard layout.
+
+[[SelectLayout.gif|Select Layout]]
+
+Select "Troubleshoot".
+
+[[SelectTroubleshoot.gif|Select Troubleshoot]]
+
+Select "Recover from a drive".
+
+[[SelectRecover.gif|Select Recover]]
+
+Select "Fully clean the drive".
+
+[[SelectFullClean.gif|Select Full Clean]]
+
+The recovery process will then get ready.
+
+[[GettingRecoveryReady.gif|Getting Recovery Ready]]
+
+Click "Recover" to start the recovery process.
+
+[[StartRecovery.gif|Start Recovery]]
+
+The recovery process will reboot the system.
+
+[[RecoveryResetting.gif|Recovery Resetting]]
+
+The recovery process will then start.
+
+[[Recovering.gif|Recovering]]
+
+As part of the recovery process, all encryption keys will be erased from the
+TPM. Press F9.
+
+[[ClearTPM.gif|Clear TPM]]
+
+The system will restart and then install Windows.
+
+[[InstallingWindows.gif|Installing Windows]]
+
+When Windows installation is complete, the Windows setup will be presented.
+
+[[WindowsSetup.gif|Windows Setup]]
+
