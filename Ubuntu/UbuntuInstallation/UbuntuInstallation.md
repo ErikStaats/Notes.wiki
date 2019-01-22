@@ -1,5 +1,8 @@
 # Ubuntu Installation Notes
 
+* [How to create a USB install drive from Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows).
+
+
 ## How to install Ubuntu from a USB install drive
 
 To install Ubuntu from a USB install drive, reboot and enter the boot menu by
