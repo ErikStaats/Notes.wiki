@@ -2,7 +2,8 @@
 
 ## Week of 01/07/2019
 
-* Added [Windows Recovery Notes](WindowsRecovery).
+* Added [Windows Recovery Notes](WindowsRecovery) and
+[Ubuntu Installation Notes](UbuntuInstallation)
 * Updated [Windows Notes](Windows).
 
 

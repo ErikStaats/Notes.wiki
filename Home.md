@@ -8,6 +8,8 @@ Welcome to the personal notes of Erik Staats.
     * [GitHub Notes](GitHub)
     * [Ubuntu Notes](Ubuntu)
         * [Package Management Notes](PackageManagement)
+        * [Ubuntu Installation Notes](UbuntuInstallation)
     * [Windows Notes](Windows)
+        * [Windows Recovery Notes](WindowsRecovery)
     * [Work Journal](WorkJournal)
 
