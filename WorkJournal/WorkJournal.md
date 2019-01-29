@@ -1,6 +1,11 @@
 # Work Journal
 
-## Week of 01/07/2019
+## Week of 01/28/2019
+
+* Updated [Package Management Notes](PackageManagement).
+
+
+## Week of 01/14/2019
 
 * Added [Windows Recovery Notes](WindowsRecovery) and
 [Ubuntu Installation Notes](UbuntuInstallation).
