@@ -2,7 +2,8 @@
 
 ## Week of 01/28/2019
 
-* Updated [Package Management Notes](PackageManagement).
+* Updated [Package Management Notes](PackageManagement) and
+[GitHub Notes](GitHub).
 
 
 ## Week of 01/14/2019
