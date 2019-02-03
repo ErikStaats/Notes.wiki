@@ -1,5 +1,9 @@
 # Package Management Notes
 
+* [How to create a Debian package](#how-to-create-a-debian-package)
+* [How to remove a Debian package](#how-to-remove-a-debian-package)
+
+
 ## Links
 
 * [How to install a .deb file](https://unix.stackexchange.com/questions/159094/how-to-install-a-deb-file-by-dpkg-i-or-by-apt)
