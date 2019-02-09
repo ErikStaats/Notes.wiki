@@ -1,5 +1,10 @@
 # Work Journal
 
+## Week of 02/04/2019
+
+* Added [Git Notes](Git).
+
+
 ## Week of 01/28/2019
 
 * Updated [Package Management Notes](PackageManagement) and
