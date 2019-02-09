@@ -1,5 +1,10 @@
 # Git Notes
 
+* [How to create a branch](#how-to-create-a-branch)
+* [How to delete a branch](#how-to-delete-a-branch)
+* [How to display local git info](#how-to-display-local-git-info)
+
+
 ## Links
 
 * [Create a new branch with git and manage branches](https://stackoverflow.com/questions/4752387/pushing-a-local-branch-up-to-github)
@@ -50,3 +55,26 @@ To https://github.com/ErikStaats/Test.git
  - [deleted]         my_branch
 Edee$
 ```
+
+
+## How to display local git info
+
+To display local git info like branch and remote mappings, look in the file
+"'.git/config'".
+
+```
+Edee$ cat .git/config
+[core]
+        repositoryformatversion = 0
+        filemode = true
+        bare = false
+        logallrefupdates = true
+[remote "origin"]
+        url = https://github.com/ErikStaats/Test.git
+        fetch = +refs/heads/*:refs/remotes/origin/*
+[branch "master"]
+        remote = origin
+        merge = refs/heads/master
+Edee$
+```
+
