@@ -3,6 +3,7 @@
 ## Week of 02/04/2019
 
 * Added [Git Notes](Git).
+* Updated [GitHub Notes](GitHub).
 
 
 ## Week of 01/28/2019
