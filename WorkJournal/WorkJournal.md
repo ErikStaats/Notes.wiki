@@ -5,6 +5,10 @@
 * Worked on [Edee](https://github.com/ErikStaats/Edee).
     * Submitted:
 [Add Edee Debian package.](https://github.com/ErikStaats/Edee/pull/1)
+    * Submitted:
+[Add installation of git and vim.](https://github.com/ErikStaats/Edee/pull/2)
+    * Submitted:
+[Add installation of screen.](https://github.com/ErikStaats/Edee/pull/3)
 * Added [Git Notes](Git).
 * Updated [GitHub Notes](GitHub).
 
