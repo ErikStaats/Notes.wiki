@@ -2,6 +2,9 @@
 
 ## Week of 02/04/2019
 
+* Worked on [Edee](https://github.com/ErikStaats/Edee).
+    * Submitted:
+[Add Edee Debian package.](https://github.com/ErikStaats/Edee/pull/1)
 * Added [Git Notes](Git).
 * Updated [GitHub Notes](GitHub).
 
