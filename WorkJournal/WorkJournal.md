@@ -10,7 +10,7 @@
     * Submitted:
 [Add installation of screen.](https://github.com/ErikStaats/Edee/pull/3)
 * Added [Git Notes](Git).
-* Updated [GitHub Notes](GitHub).
+* Updated [GitHub Notes](GitHub) and [Ubuntu Notes](Ubuntu).
 
 
 ## Week of 01/28/2019
