@@ -2,7 +2,7 @@
 
 * [Links](#links)
 * [Markdown links](#markdown-links)
-* [GitHub Change Reviews}(#github-change-reviews)
+* [GitHub Change Reviews](#github-change-reviews)
 
 
 ## Links
@@ -78,17 +78,17 @@ Click on "Create pull request" to create the pull request.
 The pull request should be created and the pull request page presented. To merge the change
 to the `master` branch, click "Rebase and merge".
 
-![Select Rebase and Merge](SelectRebaseAndMerge.gif "Select Rebase and Merge")
+[[SelectRebaseAndMerge.gif|Select Rebase and Merge]]
 
 Click "Confirm rebase and merge".
 
-![Confirm Rebase and Merge](ConfirmRebaseAndMerge.gif "Confirm Rebase and Merge")
+[[ConfirmRebaseAndMerge.gif|Confirm Rebase and Merge]]
 
 The pull request should now be merged.
 
-![Pull Request Merged](PullRequestMerged.gif "Pull Request Merged")
+[[PullRequestMerged.gif|Pull Request Merged]]
 
-![Merged Change](MergedChange.gif "Merged Change")
+[[MergedChange.gif|Merged Change]]
 
 Finally, delete the `review` branch on the remote repo.
 
