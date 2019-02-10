@@ -82,7 +82,7 @@ to the `master` branch, click "Rebase and merge".
 
 Click "Confirm rebase and merge".
 
-[[ConfirmRebaseAndMerge.gif|Confirm Rebase and Merge]]
+[[ConfirmAndRebaseMerge.gif|Confirm and Rebase Merge]]
 
 The pull request should now be merged.
 
