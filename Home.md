@@ -5,6 +5,7 @@ Welcome to the personal notes of Erik Staats.
 ## Site map
 
 * [Home](Home)
+    * [Git Notes](Git)
     * [GitHub Notes](GitHub)
     * [Ubuntu Notes](Ubuntu)
         * [Package Management Notes](PackageManagement)
