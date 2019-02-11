@@ -37,7 +37,7 @@ edee$ sudo umount /dev/sda1
 edee$
 ```
 
-Use `dd` with device `/dev/sdb` to zero out the drive.
+Use `dd` with device `/dev/sda` to zero out the drive.
 
 ```
 edee$ time (sudo dd status=progress if=/dev/zero of=/dev/sda bs=4k && sync)
