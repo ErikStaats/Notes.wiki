@@ -1,5 +1,10 @@
 # Work Journal
 
+## Week of 02/11/2019
+
+* Updated [Ubuntu Installation Notes](UbuntuInstallation).
+
+
 ## Week of 02/04/2019
 
 * Worked on [Edee](https://github.com/ErikStaats/Edee).

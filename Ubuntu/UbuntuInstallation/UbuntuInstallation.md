@@ -1,6 +1,7 @@
 # Ubuntu Installation Notes
 
 * [How to create a USB install drive from Windows](https://tutorials.ubuntu.com/tutorial/tutorial-create-a-usb-stick-on-windows).
+* [Automating the installation using preseeding](https://help.ubuntu.com/lts/installation-guide/amd64/apb.html)
 
 
 ## How to install Ubuntu from a USB install drive
