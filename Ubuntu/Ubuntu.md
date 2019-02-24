@@ -1,5 +1,6 @@
 # Ubuntu Notes
 
+* [Links](#links)
 * [How to format a USB drive](#how-to-format-a-usb-drive)
 
 
@@ -7,7 +8,6 @@
 
 * [How can I tell Ubuntu to do nothing when I close my laptop lid?](https://askubuntu.com/questions/15520/how-can-i-tell-ubuntu-to-do-nothing-when-i-close-my-laptop-lid)
 * [How to format a USB flash drive?](https://askubuntu.com/questions/22381/how-to-format-a-usb-flash-drive)
-* [InstallCDCustomization](https://help.ubuntu.com/community/InstallCDCustomization)
 
 
 ## How to format a USB drive
