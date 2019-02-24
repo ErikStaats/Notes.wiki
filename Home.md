@@ -10,6 +10,7 @@ Welcome to the personal notes of Erik Staats.
     * [Ubuntu Notes](Ubuntu)
         * [Package Management Notes](PackageManagement)
         * [Ubuntu Installation Notes](UbuntuInstallation)
+        * [Ubuntu Installer Notes](UbuntuInstaller)
     * [Windows Notes](Windows)
         * [Windows Recovery Notes](WindowsRecovery)
     * [Work Journal](WorkJournal)
