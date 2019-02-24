@@ -22,7 +22,7 @@ the files to `cd_image`.
 
 ```
 Edee$ mkdir cd_mnt
-Edee$ sudo mount -o loop ../tmp/ubuntu-18.04.2-desktop-amd64.iso cd_mnt
+Edee$ sudo mount -o loop ubuntu-18.04.2-desktop-amd64.iso cd_mnt
 mount: /home/erikstaats/dev/install/install/cd_mnt: WARNING: device write-protected, mounted read-only.
 Edee$ ls cd_mnt
 boot  casper  dists  EFI  install  isolinux  md5sum.txt  pics  pool  preseed  README.diskdefines  ubuntu
@@ -56,7 +56,7 @@ Extract the MBR from the standard installer ISO to use as the MBR template for
 the custom installer.
 
 ```
-Edee$ dd if=../tmp/ubuntu-18.04.2-desktop-amd64.iso bs=512 count=1 of=isohdpfx.bin
+Edee$ dd if=ubuntu-18.04.2-desktop-amd64.iso bs=512 count=1 of=isohdpfx.bin
 1+0 records in
 1+0 records out
 512 bytes copied, 0.000344763 s, 1.5 MB/s
@@ -124,6 +124,6 @@ Edee$
 
 After booting the USB drive, the custom installer boot menu should be presented.
 
-[[MyUbuntuInstallBootMenu.gif][My Ubuntu Install Boot Menu]]
+[[MyUbuntuInstallBootMenu.gif|My Ubuntu Install Boot Menu]]
 
 
