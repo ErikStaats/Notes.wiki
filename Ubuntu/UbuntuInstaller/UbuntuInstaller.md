@@ -17,7 +17,7 @@
 In this example, a custom USB installer is created from the
 ubuntu-18.04.2-desktop-amd64.iso standard installer ISO image.
 
-Start be mounting the standard installer ISO image at `cd_mnt` and extracting
+Start by mounting the standard installer ISO image at `cd_mnt` and extracting
 the files to `cd_image`.
 
 ```
