@@ -18,7 +18,8 @@ In this example, a custom USB installer is created from the
 ubuntu-18.04.2-desktop-amd64.iso standard installer ISO image.
 
 Start by mounting the standard installer ISO image at `cd_mnt` and extracting
-the files to `cd_image`.
+the files to `cd_image`. Change the permissions so that you can write to the
+files in `cd_image`.
 
 ```
 Edee$ mkdir cd_mnt
@@ -28,8 +29,13 @@ Edee$ ls cd_mnt
 boot  casper  dists  EFI  install  isolinux  md5sum.txt  pics  pool  preseed  README.diskdefines  ubuntu
 Edee$ mkdir cd_image
 Edee$ cp -rT cd_mnt cd_image
+Edee$ chmod -R u+w cd_image
 Edee$ ls cd_image
 boot  casper  dists  EFI  install  isolinux  md5sum.txt  pics  pool  preseed  README.diskdefines  ubuntu
+Edee$ ls -l cd_image | head -3
+total 72
+drwxr-xr-x 3 erikstaats erikstaats  4096 Mar  3 20:00 boot
+drwxr-xr-x 2 erikstaats erikstaats  4096 Mar  3 20:00 casper
 Edee$
 ```
 
