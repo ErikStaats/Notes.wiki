@@ -1,5 +1,10 @@
 # Work Journal
 
+## Week of 03/04/2019
+
+* Updated [Ubuntu Notes](Ubuntu).
+
+
 ## Week of 02/25/2019
 
 * Updated [Ubuntu Installer Notes](UbuntuInstaller).
