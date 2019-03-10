@@ -2,6 +2,7 @@
 
 * [Links](#links)
 * [How to make a custom USB installer](#how-to-make-a-custom-usb-installer)
+* [How to debug the Ubuntu installer](#how-to-debug-the-Ubuntu-installer)
 
 
 ## Links
@@ -130,7 +131,7 @@ Edee$
 After booting the USB drive, the custom installer boot menu should be presented.
 
 
-## How to debug the Ubuntu installer {#debug}
+## How to debug the Ubuntu installer
 
 To debug the Ubuntu installer, add the `DEBCONF_DEBUG=developer` option to the
 installer boot command line.
