@@ -27,7 +27,6 @@ Edee$ sudo mount -o loop ubuntu-18.04.2-desktop-amd64.iso cd_mnt
 mount: /home/erikstaats/dev/install/install/cd_mnt: WARNING: device write-protected, mounted read-only.
 Edee$ ls cd_mnt
 boot  casper  dists  EFI  install  isolinux  md5sum.txt  pics  pool  preseed  README.diskdefines  ubuntu
-Edee$ mkdir cd_image
 Edee$ cp -rT cd_mnt cd_image
 Edee$ chmod -R u+w cd_image
 Edee$ ls cd_image

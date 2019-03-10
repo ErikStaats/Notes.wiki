@@ -2,7 +2,7 @@
 
 ## Week of 03/04/2019
 
-* Updated [Ubuntu Notes](Ubuntu).
+* Updated [Ubuntu Notes](Ubuntu) and [Ubuntu Installer Notes](UbuntuInstaller).
 
 
 ## Week of 02/25/2019
