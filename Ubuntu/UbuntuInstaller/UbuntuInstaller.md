@@ -129,6 +129,46 @@ Edee$
 
 After booting the USB drive, the custom installer boot menu should be presented.
 
-[[MyUbuntuInstallBootMenu.gif|My Ubuntu Install Boot Menu]]
 
+## How to debug the Ubuntu installer {#debug}
+
+To debug the Ubuntu installer, add the `DEBCONF_DEBUG=developer` option to the
+installer boot command line.
+
+```
+Edee$ vi cd_image/boot/grub/grub.cfg
+Edee$ grep -A 4 "Install Ubuntu" cd_image/boot/grub/grub.cfg
+menuentry "Install Ubuntu" {
+        set gfxpayload=keep
+        linux   /casper/vmlinuz DEBCONF_DEBUG=developer file=/cdrom/preseed/ubuntu.seed boot=casper only-ubiquity quiet splash ---
+        initrd  /casper/initrd
+}
+Edee$
+```
+
+Build and boot the installer, and when the first installer screen is presented,
+Use `Ctrl-Atl-F2` to enter a virtual console. Log in with username "ubuntu".
+
+```
+Ubuntu 18.04.2 LTS ubuntu tty2
+ubuntu login: ubuntu
+Welcom to Ubuntu 18.04.2 LTS (GNU/Linux 4.18.0-15-generic x86_64)
+.
+.
+.
+ubuntu@ubuntu:~$
+```
+
+Installer debug logs will be written to `/var/log/installer/debug`.
+
+```
+ubuntu@ubuntu:~$ more  /var/log/installer/debug
+Ubiquity 18.04.14.12
+.
+.
+.
+```
+
+
+[[MyUbuntuInstallBootMenu.gif|My Ubuntu Install Boot Menu]]
 
