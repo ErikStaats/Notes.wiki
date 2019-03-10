@@ -141,6 +141,8 @@ Edee$
 
 After booting the USB drive, the custom installer boot menu should be presented.
 
+[[MyUbuntuInstallBootMenu.gif|My Ubuntu Install Boot Menu]]
+
 
 ## How to debug the Ubuntu installer
 
@@ -216,7 +218,4 @@ debconf (developer): <-- SET debian-installer/locale en_US
 debconf (developer): <-- FSET debian-installer/locale seen true
 ubuntu@ubuntu:~$
 ```
-
-
-[[MyUbuntuInstallBootMenu.gif|My Ubuntu Install Boot Menu]]
 
