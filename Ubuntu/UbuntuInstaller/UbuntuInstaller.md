@@ -1,8 +1,10 @@
 # Ubuntu Installer Notes
 
 * [Links](#links)
+* [Automation links](#automation-links)
 * [How to make a custom USB installer](#how-to-make-a-custom-usb-installer)
-* [How to debug the Ubuntu installer](#how-to-debug-the-Ubuntu-installer)
+* [How to debug the Ubuntu installer](#how-to-debug-the-ubuntu-installer)
+* [How to automate the installer with a preseed file](#how-to-automate-the-installer-with-a-preseed-file)
 
 
 ## Links
@@ -11,6 +13,15 @@
 * [Remastering the Install ISO](https://wiki.archlinux.org/index.php/Remastering_the_Install_ISO)
 * [How do I create an EFI-bootable ISO of a customized version of Ubuntu?](https://askubuntu.com/questions/457528/how-do-i-create-an-efi-bootable-iso-of-a-customized-version-of-ubuntu)
 * [Explanation of mkisofs CLI argument ordering](https://unix.stackexchange.com/questions/491043/boot-grub-efi-img-invalid-image-size)
+* [Debugging Ubiquity](https://wiki.ubuntu.com/DebuggingUbiquity)
+* [Installer options](https://wiki.ubuntu.com/DesktopCDOptions)
+
+
+### Automation links
+
+* [Automating Ubiquity](https://wiki.ubuntu.com/UbiquityAutomation)
+* [Debian Automating the installation using preseeding](https://www.debian.org/releases/stable/i386/apb.html)
+* [Modify installer behaviour using a Preseed file](https://help.ubuntu.com/community/InstallCDCustomization#Modify_installer_behaviour_using_a_Preseed_file)
 
 
 ## How to make a custom USB installer
@@ -168,6 +179,42 @@ Ubiquity 18.04.14.12
 .
 .
 .
+```
+
+
+## How to automate the installer with a preseed file
+
+To automate the Ubiquity installer, add the `automatic-ubiquity` option to the
+installer boot command line. This causes Ubiquity to skip installer pages for
+configuration options that have been specified in preseed files.
+
+Additional preseed files can be specified with the `file=` boot command line
+option. In this example, the `edee.seed` preseed file is added to the
+installation and is configured to set the locale to `en_US`.
+
+```
+Edee$ vi cd_image/preseed/edee.seed
+Edee$ more cd_image/preseed/edee.seed
+d-i debian-installer/locale string en_US
+Edee$ vi cd_image/boot/grub/grub.cfg
+Edee$ grep -A 4 "Install Ubuntu" cd_image/boot/grub/grub.cfg
+menuentry "Install Ubuntu" {
+        set gfxpayload=keep
+        linux   /casper/vmlinuz DEBCONF_DEBUG=developer automatic-ubiquity file=/cdrom/preseed/edee.seed file=/cdrom/preseed/ubuntu.seed boot=casper only-ubiquity quiet splash ---
+        initrd  /casper/initrd
+}
+Edee$
+```
+
+Build and boot the installer. The installer locale screen should be skipped. In
+addition, checking the installer boot logs should show that the
+`debian-installer/locale` setting has been seen and set to `en_US`.
+
+```
+ubuntu@ubuntu:~$ sudo grep debian-installer/locale /var/log/boot.log
+debconf (developer): <-- SET debian-installer/locale en_US
+debconf (developer): <-- FSET debian-installer/locale seen true
+ubuntu@ubuntu:~$
 ```
 
 
