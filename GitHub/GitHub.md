@@ -69,11 +69,11 @@ Edee$
 On the GitHub repo page, an option to "Compare and Pull Request" should be
 presented to create a pull request from `review` to `master`.
 
-![Compare and Pull Request](CompareAndPullRequest.gif "Compare and Pull Request")
+[[CompareAndPullRequest.gif|Compare and Pull Request]]
 
 Click on "Create pull request" to create the pull request.
 
-![Create Pull Request](CreatePullRequest.gif "Create Pull Request")
+[[CreatePullRequest.gif|Create Pull Request]]
 
 The pull request should be created and the pull request page presented. To merge the change
 to the `master` branch, click "Rebase and merge".
@@ -98,4 +98,4 @@ To https://github.com/ErikStaats/Test.git
  - [deleted]         review
 Edee$
 ```
-
+
