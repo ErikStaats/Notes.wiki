@@ -2,6 +2,9 @@
 
 ## Week of 04/08/2019
 
+* Worked on [Edee](https://github.com/ErikStaats/Edee).
+    * Submitted:
+[Add installation of p7zip.](https://github.com/ErikStaats/Edee/pull/4)
 * Updated [GitHub Notes](GitHub).
 
 
